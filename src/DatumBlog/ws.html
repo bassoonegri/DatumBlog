@@ -1,0 +1,11 @@
+﻿<!doctype html>
+<meta charset="utf-8">
+<script>
+const ws = new WebSocket("ws://localhost:5057/ws/notifications");
+ws.onopen=()=>console.log("WS open");
+ws.onmessage=e=>console.log("WS msg:", e.data);
+ws.onclose=()=>console.log("WS closed");
+</script>
+<body>
+    Abra o console (F12). Crie um post no Postman e veja a mensagem chegar.
+</body>

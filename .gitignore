@@ -1,0 +1,10 @@
+﻿bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+.vscode/
+.vs/
+*.db-wal
+*.db-shm
