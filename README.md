@@ -232,6 +232,18 @@ npx wscat -c ws://localhost:5057/ws/notifications
 
 ---
 
+## Testes unitários
+
+Os testes foram implementados com **xUnit** e **FluentAssertions**, isolando a camada de aplicação com **repositórios em memória** e um **notification bus fake** (sem EF/SQL).  
+Cobertura principal: `AuthService` (registro/login/JWT) e `PostService` (criar/editar/excluir + regras de autor).
+
+**Executar:**
+```bash
+dotnet test
+```
+
+---
+
 ## Design e SOLID
 - **SRP**: classes com responsabilidade única (repositórios, serviços, hub WS, DTOs).
 - **DIP**: controllers → `I*Service`; services → `I*Repository` e `INotificationBus` (API injeta adaptação WebSocket).
