@@ -5,21 +5,25 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{67C431FD-2DD9-4C3F-843D-EE67F2EC6B12}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatumBlog.Domain", "src\DatumBlog.Domain\DatumBlog.Domain.csproj", "{4FA409B7-7296-482E-84A9-12AF872954CF}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DatumBlog.Domain", "src\DatumBlog.Domain\DatumBlog.Domain.csproj", "{4FA409B7-7296-482E-84A9-12AF872954CF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatumBlog.Application", "src\DatumBlog.Application\DatumBlog.Application.csproj", "{870A16A4-D0FC-4408-8AF6-8AA311E17834}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DatumBlog.Application", "src\DatumBlog.Application\DatumBlog.Application.csproj", "{870A16A4-D0FC-4408-8AF6-8AA311E17834}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatumBlog.Data", "src\DatumBlog.Data\DatumBlog.Data.csproj", "{44152D47-1CFD-48C9-943C-0C995F38C5DA}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DatumBlog.Data", "src\DatumBlog.Data\DatumBlog.Data.csproj", "{44152D47-1CFD-48C9-943C-0C995F38C5DA}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatumBlog", "src\DatumBlog\DatumBlog.csproj", "{31FA82D4-5E45-462F-AE95-7B6BF821B097}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DatumBlog", "src\DatumBlog\DatumBlog.csproj", "{31FA82D4-5E45-462F-AE95-7B6BF821B097}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{B0E38375-B8E1-4E2B-A9A5-3B514D4AACDD}"
+	ProjectSection(SolutionItems) = preProject
+		SanityTests.cs = SanityTests.cs
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DatumBlog.Tests", "tests\DatumBlog.Tests\DatumBlog.Tests.csproj", "{229191AB-2603-4A32-A0A2-F3AE3889F0AD}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
-	EndGlobalSection
-	GlobalSection(SolutionProperties) = preSolution
-		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{4FA409B7-7296-482E-84A9-12AF872954CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -38,11 +42,22 @@ Global
 		{31FA82D4-5E45-462F-AE95-7B6BF821B097}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{31FA82D4-5E45-462F-AE95-7B6BF821B097}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{31FA82D4-5E45-462F-AE95-7B6BF821B097}.Release|Any CPU.Build.0 = Release|Any CPU
+		{229191AB-2603-4A32-A0A2-F3AE3889F0AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{229191AB-2603-4A32-A0A2-F3AE3889F0AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{229191AB-2603-4A32-A0A2-F3AE3889F0AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{229191AB-2603-4A32-A0A2-F3AE3889F0AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{4FA409B7-7296-482E-84A9-12AF872954CF} = {67C431FD-2DD9-4C3F-843D-EE67F2EC6B12}
 		{870A16A4-D0FC-4408-8AF6-8AA311E17834} = {67C431FD-2DD9-4C3F-843D-EE67F2EC6B12}
 		{44152D47-1CFD-48C9-943C-0C995F38C5DA} = {67C431FD-2DD9-4C3F-843D-EE67F2EC6B12}
 		{31FA82D4-5E45-462F-AE95-7B6BF821B097} = {67C431FD-2DD9-4C3F-843D-EE67F2EC6B12}
+		{229191AB-2603-4A32-A0A2-F3AE3889F0AD} = {B0E38375-B8E1-4E2B-A9A5-3B514D4AACDD}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CDB20FB6-C91D-4F37-941D-11AA7641B305}
 	EndGlobalSection
 EndGlobal
